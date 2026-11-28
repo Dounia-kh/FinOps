@@ -1,0 +1,36 @@
+
+# API
+fastapi
+uvicorn[standard]
+
+# Configuration et validation
+pydantic
+pydantic-settings
+python-dotenv
+
+# Base de données
+sqlalchemy
+psycopg[binary]
+alembic
+
+# AWS
+boto3
+
+# Traitement des données
+pandas
+
+# Tests
+pytest
+httpx
+#fastapi	Créer notre API REST
+#uvicorn	Exécuter le serveur API
+#pydantic	Valider les données
+#pydantic-settings	Gérer la configuration
+#python-dotenv	Lire les variables du fichier .env
+#sqlalchemy	Communiquer avec PostgreSQL
+#psycopg	Connecter Python à PostgreSQL
+#alembic	Gérer les migrations de la base de données
+#boto3	Communiquer avec les services AWS
+#pandas	Traiter les données de coûts AWS
+#pytest	Exécuter les tests
+#httpx	Tester les endpoints de notre API
